@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T10:40:06-05:00",
-  "scan_count": 163,
+  "last_updated": "2026-12-22T10:10:36-05:00",
+  "scan_count": 164,
   "rfps": [
     {
       "id": "rfp-001",
@@ -431,6 +431,25 @@
         "technical assistance"
       ],
       "match_score": 70,
+      "status": "new"
+    },
+    {
+      "id": "rfp-023",
+      "title": "Sustaining Trauma-Informed Practice: Consultant for Child Welfare and Juvenile Justice",
+      "issuer": "City of Philadelphia Department of Human Services",
+      "source": "City of Philadelphia eContract Philly (Opportunity 21261211143734)",
+      "state": "PA",
+      "sector": "Children, Youth & Families",
+      "value": 1000000,
+      "due_date": "2027-01-28",
+      "posted_date": "2026-12-22",
+      "url": "https://philawx.phila.gov/econtract/",
+      "summary": "The Philadelphia Department of Human Services is seeking a consultant or consulting team to sustain and embed its trauma-informed transformation across the child welfare and juvenile justice system. Work includes strengthening implementation teams, coaching models, governance and measurement, and delivering a sustainability roadmap. The City lists an amount of up to $1,000,000, which is a ceiling and not a confirmed budget. A pre-proposal meeting is January 7, 2027, questions are due January 14, and proposals are due January 28, 2027 at 5:00 p.m.; find it on the portal under New Contract Opportunities, number 21261211143734.",
+      "matched_keywords": [
+        "consulting",
+        "coaching"
+      ],
+      "match_score": 68,
       "status": "new"
     }
   ]
