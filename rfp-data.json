@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T10:16:32-05:00",
-  "scan_count": 165,
+  "last_updated": "2026-12-24T21:03:17-05:00",
+  "scan_count": 166,
   "rfps": [
     {
       "id": "rfp-001",
@@ -450,6 +450,45 @@
         "coaching"
       ],
       "match_score": 68,
+      "status": "new"
+    },
+    {
+      "id": "rfp-024",
+      "title": "Drug and Alcohol Program Evaluation (RFP 26-71)",
+      "issuer": "Montgomery County, Pennsylvania (Office of Drug and Alcohol)",
+      "source": "Montgomery County PA Bonfire portal (details from HigherGov and Proposal Workspace summaries)",
+      "state": "PA",
+      "sector": "Health & Human Services",
+      "value": 130000,
+      "due_date": "2027-01-26",
+      "posted_date": "2026-12-17",
+      "url": "https://montcopa.bonfirehub.com/opportunities/267300",
+      "summary": "Montgomery County, Pennsylvania is seeking a firm to maintain and improve its evaluation system for substance use prevention and student assistance programs. Work includes data collection and quality checks, training and technical assistance for seven provider organizations, needs assessment support, dashboards, and regular reporting. Year one funding is $130,000 starting July 1, 2027, with up to four one-year renewals; at least five years of research and data analysis experience is required. Questions are due January 19 and proposals are due January 26, 2027.",
+      "matched_keywords": [
+        "needs assessment",
+        "technical assistance",
+        "evaluation"
+      ],
+      "match_score": 66,
+      "status": "new"
+    },
+    {
+      "id": "rfp-025",
+      "title": "Research on Cost-Effective Outreach to Increase Residential Stormwater BMP Adoption",
+      "issuer": "Chesapeake Bay Trust",
+      "source": "Chesapeake Bay Trust Bidder Opportunities",
+      "state": "MD",
+      "sector": "Environment",
+      "value": 50000,
+      "due_date": "2027-02-01",
+      "posted_date": "2026-12-18",
+      "url": "https://cbtrust.org/wp-content/uploads/RFP-for-Contractual-Services-Rebate-Research.pdf",
+      "summary": "The Chesapeake Bay Trust is seeking a consultant to study which outreach strategies most cost-effectively lead residents to install stormwater practices through its rebate programs. The work includes a research protocol, field testing of outreach methods, outcome evaluation, a cost-effectiveness analysis, and a final report, with completion by June 30, 2028. Bids may not exceed $50,000, and experience with applied social science and field experiments is requested. A virtual information session is January 7, 2027 at 12:00 p.m., and proposals are due February 1, 2027 at 4:00 p.m. Eastern.",
+      "matched_keywords": [
+        "consulting",
+        "evaluation"
+      ],
+      "match_score": 62,
       "status": "new"
     }
   ]
