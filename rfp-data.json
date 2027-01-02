@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T11:26:23-05:00",
-  "scan_count": 169,
+  "last_updated": "2027-01-01T19:27:05-05:00",
+  "scan_count": 170,
   "rfps": [
     {
       "id": "rfp-001",
@@ -489,6 +489,66 @@
         "evaluation"
       ],
       "match_score": 62,
+      "status": "new"
+    },
+    {
+      "id": "rfp-026",
+      "title": "Community Engagement and Communications Consulting",
+      "issuer": "City of Philadelphia Water Department (Public Affairs Division)",
+      "source": "City of Philadelphia eContract Philly (Opportunity 21261216081241)",
+      "state": "PA",
+      "sector": "Environment",
+      "value": 500000,
+      "due_date": "2027-01-29",
+      "posted_date": "2026-12-28",
+      "url": "https://philawx.phila.gov/econtract/",
+      "summary": "The Philadelphia Water Department is seeking a consultant to carry out a community engagement and communications strategy covering drinking water, sewer, and stormwater infrastructure. Work includes outreach to neighborhood organizations, stakeholder strategies, public meetings, partnership development, surveys and evaluation, along with graphic design and video, and one listing says at least three full-time staff must be embedded with the department, so a communications partner may be needed. The City portal lists the amount as to be determined, while that listing gives $500,000 to $1,500,000. A pre-proposal meeting is listed for January 11, 2027, questions for January 13, and proposals are due January 29, 2027 at 5:00 p.m.; find it on the portal under New Contract Opportunities, number 21261216081241.",
+      "matched_keywords": [
+        "community engagement",
+        "capacity building",
+        "consulting",
+        "evaluation"
+      ],
+      "match_score": 84,
+      "status": "new"
+    },
+    {
+      "id": "rfp-027",
+      "title": "Main Street Revitalization Strategy and Downtown Investment District Renewal Plan",
+      "issuer": "Lancaster Downtown Investment District Authority",
+      "source": "PennBid (Opportunity 268460; details from GovTribe)",
+      "state": "PA",
+      "sector": "Economic Development",
+      "value": 80000,
+      "due_date": "2027-02-01",
+      "posted_date": "2026-12-29",
+      "url": "https://pennbid.bonfirehub.com/opportunities/268460",
+      "summary": "The Lancaster Downtown Investment District Authority in Pennsylvania is seeking a planning consultant to prepare a five-year Main Street revitalization strategy and district renewal plan for May 2028 through April 2033. Work includes a market assessment, stakeholder and property owner engagement, a facilitated strategy workshop, an organizational sustainability review, and a financial and assessment analysis of the district. The planning budget is about $80,000, which includes an estimated $50,000 state funding request and is not a guaranteed contract amount. Questions are due January 15 and proposals are due February 1, 2027 at 5:00 p.m. Eastern.",
+      "matched_keywords": [
+        "community engagement",
+        "facilitation",
+        "consulting"
+      ],
+      "match_score": 67,
+      "status": "new"
+    },
+    {
+      "id": "rfp-028",
+      "title": "Economic Development Strategic Plan",
+      "issuer": "Maryland county government (issuing county not named in posting)",
+      "source": "RFPMart (commercial RFP marketplace, MRB-59627)",
+      "state": "MD",
+      "sector": "Economic Development",
+      "value": 200000,
+      "due_date": "2027-02-08",
+      "posted_date": "2027-01-01",
+      "url": "https://www.rfpmart.com/1215010-usa-maryland-economic-development-strategic-plan-service-rfp.html",
+      "summary": "A Maryland county is seeking a consultant to prepare an economic development strategic plan with guidance from a planning advisory committee. Work includes an economic, market, and housing baseline, a review of existing plans, and engagement with employers, workforce and education partners, real estate interests, and municipal and community partners. The budget is up to $200,000 for a one-year contract. Questions are due January 19 and proposals are due February 8, 2027; the posting does not name the county, so confirm the issuer and the official documents before pursuing.",
+      "matched_keywords": [
+        "strategic planning",
+        "community engagement"
+      ],
+      "match_score": 66,
       "status": "new"
     }
   ]
