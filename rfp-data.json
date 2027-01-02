@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T19:27:05-05:00",
-  "scan_count": 170,
+  "last_updated": "2027-01-02T10:45:31-05:00",
+  "scan_count": 171,
   "rfps": [
     {
       "id": "rfp-001",
@@ -534,21 +534,21 @@
     },
     {
       "id": "rfp-028",
-      "title": "Economic Development Strategic Plan",
-      "issuer": "Maryland county government (issuing county not named in posting)",
-      "source": "RFPMart (commercial RFP marketplace, MRB-59627)",
+      "title": "Countywide Economic Strategic Plan (Contract ACECD-04-1226)",
+      "issuer": "Allegany County, Maryland (Economic and Community Development)",
+      "source": "eMaryland Marketplace Advantage (eMMA), BPM060296; details read from HigherGov",
       "state": "MD",
       "sector": "Economic Development",
       "value": 200000,
       "due_date": "2027-02-08",
-      "posted_date": "2027-01-01",
-      "url": "https://www.rfpmart.com/1215010-usa-maryland-economic-development-strategic-plan-service-rfp.html",
-      "summary": "A Maryland county is seeking a consultant to prepare an economic development strategic plan with guidance from a planning advisory committee. Work includes an economic, market, and housing baseline, a review of existing plans, and engagement with employers, workforce and education partners, real estate interests, and municipal and community partners. The budget is up to $200,000 for a one-year contract. Questions are due January 19 and proposals are due February 8, 2027; the posting does not name the county, so confirm the issuer and the official documents before pursuing.",
+      "posted_date": "2026-12-31",
+      "url": "https://www.highergov.com/sl/contract-opportunity/md-countywide-economic-strategic-plan-79257440/",
+      "summary": "Allegany County, Maryland is seeking a consultant to prepare a five-year economic development strategic plan with a prioritized implementation matrix and a first-year action agenda. Work includes economic and peer analysis, stakeholder interviews, four focus groups, a countywide survey, at least two public input sessions, and a housing assessment. The budget is capped at $200,000. Questions are due January 19 at 3:00 PM, and five hard copies plus a USB copy must be physically received by February 8, 2027 at 3:00 PM.",
       "matched_keywords": [
         "strategic planning",
         "community engagement"
       ],
-      "match_score": 66,
+      "match_score": 76,
       "status": "new"
     }
   ]
